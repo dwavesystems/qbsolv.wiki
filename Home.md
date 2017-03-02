@@ -1,0 +1,1 @@
+I wasn't sure if this was the correct place to post this question/request, but here goes.   Has there been effort in converting this Linux based code to run in Visual Studio on a Windows machine?  I think the code is very close to being compatible with Visual Studio C.
